@@ -49,25 +49,42 @@
     </main>
 
     <div class="signature">
-        created by P
+        created by Parsa
     </div>
 
     <script src="./script.js"></script>
 
-  <script>
-var t = setInterval(function() {
-    if (window.goatcounter && window.goatcounter.visit_count) {
-        clearInterval(t);
-        window.goatcounter.visit_count({
-            append: '#stats',
-            path: 'TOTAL'
-        });
-    }
-}, 100);
-</script>
+    <script>
+        var t = setInterval(function() {
+            if (window.goatcounter && window.goatcounter.visit_count) {
+                clearInterval(t);
 
-<script data-goatcounter="https://1819par.goatcounter.com/count"
-async src="//gc.zgo.at/count.js"></script>
-    
+                window.goatcounter.visit_count({
+                    append: '#stats',
+                    path: 'TOTAL',
+                    no_branding: true,
+                    attr: {
+                        width: '75',
+                        height: '30'
+                    },
+                    style: 
+                        div {
+                            border: 0;
+                            background: transparent;
+                            color: #ff7777;
+                            font-size: 11px;
+                        }
+                    
+                });
+            }
+        }, 100);
+    </script>
+
+    <script
+        data-goatcounter="https://1819par.goatcounter.com/count"
+        async
+        src="//gc.zgo.at/count.js">
+    </script>
+
 </body>
-</html
+</html>
