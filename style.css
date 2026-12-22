@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #ffffff;
+    font-family: Tahoma, sans-serif;
+    min-height: 100vh;
+}
+
+.memorial {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 55px 22px 100px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.intro {
+    color: #b8b8b8;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    color: #ff0026;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.divider {
+    width: 45px;
+    height: 1px;
+    background: #ff002b;
+    margin: 0 auto 20px;
+}
+
+.number {
+    color: #777777;
+    font-size: 17px;
+    letter-spacing: 3px;
+}
+
+.names {
+    text-align: center;
+}
+
+.name {
+    color: #ff0026;
+    font-size: 17px;
+    font-weight: normal;
+    line-height: 2;
+    padding: 7px 0;
+    letter-spacing: 0;
+}
+
+.ending {
+    text-align: center;
+    color: #888888;
+    font-size: 14px;
+    margin-top: 45px;
+    padding-top: 25px;
+    border-top: 1px solid #252525;
+}
+
+.signature {
+    position: fixed;
+    bottom: 18px;
+    right: 20px;
+    color: #777777;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 0.5px;
+    direction: ltr;
+    z-index: 10;
+}
+
+@media (max-width: 480px) {
+    .memorial {
+        padding: 45px 18px 90px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .name {
+        font-size: 16px;
+        line-height: 2;
+    }
+
+    .signature {
+        font-size: 14px;
+        bottom: 14px;
+        right: 14px;
+    }
+
+    .ending {
+        font-size: 13px;
+    }
+
+}
