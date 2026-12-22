@@ -20,6 +20,8 @@
 
         <header class="header">
 
+            <div id="stats"></div>
+
             <p class="intro">به یاد</p>
 
             <h1>جاویدنامان ایران</h1>
@@ -52,5 +54,39 @@
 
     <script src="./script.js"></script>
 
+    <script data-goatcounter="https://1819par.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+<script>
+(function () {
+    const timer = setInterval(function () {
+        if (window.goatcounter && window.goatcounter.visit_count) {
+            clearInterval(timer);
+
+            window.goatcounter.visit_count({
+                append: '#stats',
+                path: 'TOTAL',
+                no_branding: true,
+                style: 
+                    div {
+                        border: 0;
+                        background: transparent;
+                        color: #fff;
+                        padding: 0;
+                        margin: 0;
+                    }
+                    #gcvc-for {
+                        display: none;
+                    }
+                    #gcvc-views {
+                        color: #fff;
+                    }
+                
+            });
+        }
+    }, 100);
+})();
+</script>
+    
 </body>
 </html
