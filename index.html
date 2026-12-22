@@ -54,39 +54,20 @@
 
     <script src="./script.js"></script>
 
-    <script data-goatcounter="https://1819par.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
-
-<script>
-(function () {
-    const timer = setInterval(function () {
-        if (window.goatcounter && window.goatcounter.visit_count) {
-            clearInterval(timer);
-
-            window.goatcounter.visit_count({
-                append: '#stats',
-                path: 'TOTAL',
-                no_branding: true,
-                style: 
-                    div {
-                        border: 0;
-                        background: transparent;
-                        color: #fff;
-                        padding: 0;
-                        margin: 0;
-                    }
-                    #gcvc-for {
-                        display: none;
-                    }
-                    #gcvc-views {
-                        color: #fff;
-                    }
-                
-            });
-        }
-    }, 100);
-})();
+  <script>
+var t = setInterval(function() {
+    if (window.goatcounter && window.goatcounter.visit_count) {
+        clearInterval(t);
+        window.goatcounter.visit_count({
+            append: '#stats',
+            path: 'TOTAL'
+        });
+    }
+}, 100);
 </script>
+
+<script data-goatcounter="https://1819par.goatcounter.com/count"
+async src="//gc.zgo.at/count.js"></script>
     
 </body>
 </html
